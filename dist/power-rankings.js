@@ -1,7 +1,14 @@
 // Shared by the static page builder and the edition selector.
 (function (root) {
   const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function editionNote(edition, previous) {
+    return edition.tiers ? 'Grouped by tier • Teams shown in the Commish’s listed order.' : previous ? `Movement since ${previous.label.toLowerCase()}.` : 'First edition • Everyone starts even.';
+  }
   function render(edition, previous) {
+    if (edition.tiers) {
+      const teams = new Map(edition.teams.map(team => [team.id, team]));
+      return edition.tiers.map(tier => `<li class="ranking-tier"><section><h2 class="ranking-tier-heading">${escape(tier.name)}</h2><ul class="tier-teams">${tier.teams.map(id => `<li>${escape(teams.get(id).name)}</li>`).join('')}</ul></section></li>`).join('\n');
+    }
     const prior = new Map((previous?.teams || []).map((team, index) => [team.id, index + 1]));
     return edition.teams.map((team, index) => {
       const rank = index + 1;
@@ -14,7 +21,7 @@
       return `<li><article class="ranking-card${team.displayRank ? ' custom-rank' : ''}"><div class="ranking-number" aria-label="Rank ${escape(displayRank)}">${escape(displayRank)}</div><div class="ranking-copy"><div class="ranking-title"><h2>${escape(team.name)}</h2><span class="movement ${state}" aria-label="${escape(accessible)}">${label}</span></div>${team.comment ? `<p>${escape(team.comment)}</p>` : ''}</div></article>${team.breakAfter ? `<p class="tier-break">${escape(team.breakAfter)}</p>` : ''}</li>`;
     }).join('\n');
   }
-  if (typeof module !== 'undefined' && module.exports) module.exports = { render };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { render, editionNote };
   else {
     const editions = root.POWER_RANKINGS.editions;
     const select = document.getElementById('ranking-edition');
@@ -23,7 +30,8 @@
       const edition = editions[index];
       const previous = editions[index - 1]?.season === edition.season ? editions[index - 1] : undefined;
       document.getElementById('rankings').innerHTML = render(edition, previous);
-      document.getElementById('edition-note').textContent = previous ? `Movement since ${previous.label.toLowerCase()}.` : 'First edition • Everyone starts even.';
+      document.getElementById('edition-note').textContent = editionNote(edition, previous);
+      document.getElementById('ranking-legend').hidden = Boolean(edition.tiers);
     });
   }
 })(typeof window !== 'undefined' ? window : globalThis);

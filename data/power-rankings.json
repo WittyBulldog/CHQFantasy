@@ -481,6 +481,100 @@
           "comment": "I mean, is anyone surprised?"
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 12,
+      "label": "After Week 12",
+      "tiers": [
+        {
+          "name": "Tier 1",
+          "teams": [
+            "mark-me",
+            "brett-d",
+            "tylor-c"
+          ]
+        },
+        {
+          "name": "Tier 2",
+          "teams": [
+            "chris-m",
+            "mark-ma",
+            "jason-b"
+          ]
+        },
+        {
+          "name": "Tier 3",
+          "teams": [
+            "nick-n",
+            "dillon-m"
+          ]
+        },
+        {
+          "name": "Tier 4",
+          "teams": [
+            "dusty-d",
+            "dan-e"
+          ]
+        },
+        {
+          "name": "Mick’s Tier",
+          "teams": [
+            "mickey-b",
+            "jason-h"
+          ]
+        }
+      ],
+      "teams": [
+        {
+          "id": "mark-me",
+          "name": "Mels-16"
+        },
+        {
+          "id": "brett-d",
+          "name": "DonkeyWoodDean"
+        },
+        {
+          "id": "tylor-c",
+          "name": "Silence of the Lamb"
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris’s Team"
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark’s Team"
+        },
+        {
+          "id": "jason-b",
+          "name": "Slim Pickens"
+        },
+        {
+          "id": "nick-n",
+          "name": "Beast Infection"
+        },
+        {
+          "id": "dillon-m",
+          "name": "Dillon’s Team"
+        },
+        {
+          "id": "dusty-d",
+          "name": "West Coast"
+        },
+        {
+          "id": "dan-e",
+          "name": "Daniel’s Primo Team"
+        },
+        {
+          "id": "mickey-b",
+          "name": "Overdue Bills"
+        },
+        {
+          "id": "jason-h",
+          "name": "Gotham Knights"
+        }
+      ]
     }
   ]
 }

@@ -20,7 +20,7 @@ assert.ok(!swami.weeks.some(w=>w.week===9&&w.picks.length));
 assert.equal(swami.weeks.flatMap(w=>w.picks).filter(p=>p.winner===p.pick).length,21);
 const allPlay=require('./all-play-records.cjs').calculateAllPlay(awards,data.teams);
 assert.ok(allPlay.rows.every(r=>r.wins+r.losses+r.ties===99));
-const rankings=JSON.parse(fs.readFileSync('data/power-rankings.json','utf8')).editions.at(-1);
+const rankings=JSON.parse(fs.readFileSync('data/power-rankings.json','utf8')).editions.find(e=>e.season===2026&&e.week===9);
 assert.equal(rankings.week,9);
 assert.deepEqual(rankings.teams.map(t=>t.id),['tylor-c','chris-m','brett-d','dillon-m','dan-e','dusty-d','mark-me','jason-b','nick-n','mark-ma','jason-h','mickey-b']);
 assert.ok(rankings.teams.every(t=>t.comment));

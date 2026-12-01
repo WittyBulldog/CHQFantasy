@@ -4,6 +4,13 @@
 .rankings-toolbar select { margin-left:10px; padding:12px; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:8px; font:inherit; }
 .rankings-toolbar p,.legend { color:var(--muted); font-size:13px; line-height:1.7; }
 .legend { display:flex; flex-wrap:wrap; gap:16px; margin:0 0 24px; }
+.legend[hidden] { display:none; }
+.ranking-tier { overflow:hidden; border:1px solid var(--line); border-radius:16px; background:linear-gradient(135deg,#151e2c,#0d141e); }
+.ranking-tier:first-child { border-color:rgba(245,196,81,.5); }
+.ranking-tier-heading { margin:0; padding:18px 24px; color:var(--gold); background:rgba(245,196,81,.06); border-bottom:1px solid var(--line); font-size:22px; letter-spacing:-.025em; }
+.tier-teams { list-style:none; padding:8px 24px; margin:0; }
+.tier-teams li { padding:16px 0; font-size:19px; font-weight:700; }
+.tier-teams li + li { border-top:1px solid var(--line); }
 .rankings-list { list-style:none; padding:0; margin:0; display:grid; gap:16px; }
 .ranking-card { display:flex; gap:24px; padding:28px; border:1px solid var(--line); border-radius:16px; background:linear-gradient(135deg,#151e2c,#0d141e); }
 .rankings-list > li:first-child .ranking-card { border-color:rgba(245,196,81,.5); }
