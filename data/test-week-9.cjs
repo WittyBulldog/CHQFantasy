@@ -1,5 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
-const raw=require('./week-9-results.json'),data=require('../team-performance-data.js'),awards=require('../season-awards-data.js'),swami=require('./swami-picks.json');
+const raw=require('./week-9-results.json'),data=require('./team-performance-week-9.js'),allAwards=require('../season-awards-data.js'),swami=require('./swami-picks.json');
+const awards={...allAwards,weeks:allAwards.weeks.filter(w=>w.week<=9)};
 const rows=require('../team-performance.js').calculateTeamPerformance(data,awards);
 assert.equal(data.week,9);assert.equal(rows.length,12);
 assert.equal(awards.weeks.filter(w=>w.complete).length,9);
@@ -25,9 +26,9 @@ assert.deepEqual(rankings.teams.map(t=>t.id),['tylor-c','chris-m','brett-d','dil
 assert.ok(rankings.teams.every(t=>t.comment));
 assert.ok(rankings.teams[2].comment.includes('three losses in four weeks'));
 const weekly=fs.readFileSync('weekly-updates.html','utf8');
-assert.ok(weekly.includes('Week 9 Highlights'));assert.ok(weekly.includes('scope="colgroup" colspan="9"'));
+assert.ok(weekly.includes('Week 9 Highlights'));assert.ok(weekly.includes(`scope="colgroup" colspan="${allAwards.weeks.filter(w=>w.complete).length}"`));
 assert.ok(weekly.includes('No Week 9 Swami picks are recorded'));
-assert.ok(weekly.includes('href="#week-9-results-heading"'));
+assert.ok(weekly.includes('id="week-9-results-heading"'));
 for(let week=1;week<=8;week++)assert.ok(weekly.includes(`Week ${week} recap archive`));
 for(const file of ['weekly-updates.html','power-rankings.html']){
  const html=fs.readFileSync(file,'utf8'),ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);

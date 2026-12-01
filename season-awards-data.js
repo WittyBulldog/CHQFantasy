@@ -1,4 +1,4 @@
-// Yahoo results through Week 9 verified November 10, 2026; corrections may apply through November 12.
+// Yahoo results through Week 12 verified December 1, 2026; Week 12 corrections may apply through December 3.
 const CHQ_SEASON_AWARDS = {
   "season": 2026,
   "weeks": [
@@ -620,6 +620,213 @@ const CHQ_SEASON_AWARDS = {
           "id": "dusty-d",
           "name": "Dusty D",
           "points": 147.18
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "phase": "Regular season",
+      "complete": true,
+      "label": "Week 10 • final results",
+      "source": "https://football.fantasysports.yahoo.com/f1/317429?matchup_week=10",
+      "scores": [
+        {
+          "id": "tylor-c",
+          "name": "Tylor C",
+          "points": 153.58
+        },
+        {
+          "id": "jason-b",
+          "name": "Jason B",
+          "points": 135.58
+        },
+        {
+          "id": "nick-n",
+          "name": "Nick N",
+          "points": 72.68
+        },
+        {
+          "id": "mark-me",
+          "name": "Mark Me",
+          "points": 118.96
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris M",
+          "points": 157.62
+        },
+        {
+          "id": "dusty-d",
+          "name": "Dusty D",
+          "points": 120.2
+        },
+        {
+          "id": "dan-e",
+          "name": "Dan E",
+          "points": 85.22
+        },
+        {
+          "id": "dillon-m",
+          "name": "Dillon M",
+          "points": 155.76
+        },
+        {
+          "id": "brett-d",
+          "name": "Brett D",
+          "points": 151.92
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark Ma",
+          "points": 174.42
+        },
+        {
+          "id": "jason-h",
+          "name": "Jason H",
+          "points": 84.2
+        },
+        {
+          "id": "mickey-b",
+          "name": "Mickey B",
+          "points": 115.64
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "phase": "Regular season",
+      "complete": true,
+      "label": "Week 11 • final results",
+      "source": "https://football.fantasysports.yahoo.com/f1/317429?matchup_week=11",
+      "scores": [
+        {
+          "id": "tylor-c",
+          "name": "Tylor C",
+          "points": 132.2
+        },
+        {
+          "id": "dan-e",
+          "name": "Dan E",
+          "points": 97.2
+        },
+        {
+          "id": "nick-n",
+          "name": "Nick N",
+          "points": 60.16
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark Ma",
+          "points": 116.36
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris M",
+          "points": 131.34
+        },
+        {
+          "id": "jason-h",
+          "name": "Jason H",
+          "points": 110.76
+        },
+        {
+          "id": "dillon-m",
+          "name": "Dillon M",
+          "points": 103.86
+        },
+        {
+          "id": "mickey-b",
+          "name": "Mickey B",
+          "points": 107.66
+        },
+        {
+          "id": "brett-d",
+          "name": "Brett D",
+          "points": 120.16
+        },
+        {
+          "id": "dusty-d",
+          "name": "Dusty D",
+          "points": 110.82
+        },
+        {
+          "id": "mark-me",
+          "name": "Mark Me",
+          "points": 150.8
+        },
+        {
+          "id": "jason-b",
+          "name": "Jason B",
+          "points": 136.5
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "phase": "Regular season",
+      "complete": true,
+      "label": "Week 12 • final results",
+      "source": "https://football.fantasysports.yahoo.com/f1/317429?matchup_week=12",
+      "scores": [
+        {
+          "id": "tylor-c",
+          "name": "Tylor C",
+          "points": 157.94
+        },
+        {
+          "id": "mickey-b",
+          "name": "Mickey B",
+          "points": 159.54
+        },
+        {
+          "id": "nick-n",
+          "name": "Nick N",
+          "points": 140.14
+        },
+        {
+          "id": "dusty-d",
+          "name": "Dusty D",
+          "points": 71.82
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris M",
+          "points": 138.7
+        },
+        {
+          "id": "brett-d",
+          "name": "Brett D",
+          "points": 212.62
+        },
+        {
+          "id": "dan-e",
+          "name": "Dan E",
+          "points": 122.76
+        },
+        {
+          "id": "mark-me",
+          "name": "Mark Me",
+          "points": 128.74
+        },
+        {
+          "id": "dillon-m",
+          "name": "Dillon M",
+          "points": 81.1
+        },
+        {
+          "id": "jason-h",
+          "name": "Jason H",
+          "points": 89.36
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark Ma",
+          "points": 138.06
+        },
+        {
+          "id": "jason-b",
+          "name": "Jason B",
+          "points": 130.74
         }
       ]
     }
