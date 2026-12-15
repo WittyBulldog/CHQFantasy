@@ -3,7 +3,8 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const { render } = require('../power-rankings.js');
 const editions = JSON.parse(fs.readFileSync('data/power-rankings.json', 'utf8')).editions;
-const latest = editions.at(-1);
+const tierIndex = editions.findIndex(e=>e.season===2026 && e.week===12);
+const latest = editions[tierIndex];
 const expected = [
   ['Tier 1', ['Mels-16', 'DonkeyWoodDean', 'Silence of the Lamb']],
   ['Tier 2', ['Chris’s Team', 'Mark’s Team', 'Slim Pickens']],
@@ -20,11 +21,11 @@ assert.ok(render({teams:[{id:'test',name:'<script> & team'}],tiers:[{name:'<Tier
 let change;
 const elements = {'ranking-edition':{value:'0',addEventListener:(event,handler)=>{change=handler;}},rankings:{},'edition-note':{},'ranking-legend':{}};
 vm.runInNewContext(fs.readFileSync('power-rankings.js','utf8'), {window:{POWER_RANKINGS:{editions}},document:{getElementById:id=>elements[id]}});
-elements['ranking-edition'].value=String(editions.length-1);
+elements['ranking-edition'].value=String(tierIndex);
 change();
 assert.equal(elements['ranking-legend'].hidden,true);
 assert.ok(elements['edition-note'].textContent.includes('Grouped by tier'));
-elements['ranking-edition'].value=String(editions.length-2);
+elements['ranking-edition'].value=String(tierIndex-1);
 change();
 assert.equal(elements['ranking-legend'].hidden,false);
 assert.ok(elements.rankings.innerHTML.includes('class="ranking-number"'));

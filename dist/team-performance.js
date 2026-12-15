@@ -3,7 +3,7 @@ function calculateTeamPerformance(data, awards) {
   if(awards.season!==data.season || !week?.complete) throw Error('Performance requires a matching completed week.');
   const slots=data.slots, cents=n=>Math.round(n*100);
   if(!slots.length || slots.length>16) throw Error('Invalid lineup slots.');
-  const eligible=(position,slot)=>position.split('/').some(p=>slot==='W/R/T'?['WR','RB','TE'].includes(p):p===slot);
+  const eligible=(position,slot)=>position===slot || position.split('/').some(p=>slot==='W/R/T'?['WR','RB','TE'].includes(p):p===slot);
   const ids=new Set();
   const result=data.teams.map(team=>{
     if(ids.has(team.id)) throw Error('Duplicate team.');

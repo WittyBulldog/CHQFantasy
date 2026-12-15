@@ -1,7 +1,7 @@
-// Yahoo Week 12 starters and benches verified December 1, 2026. IR excluded; bye scores are zero.
+// Yahoo Week 14 starters and benches verified December 15, 2026.
 const CHQ_TEAM_PERFORMANCE = {
   "season": 2026,
-  "week": 12,
+  "week": 14,
   "slots": [
     "QB",
     "RB",
@@ -17,487 +17,323 @@ const CHQ_TEAM_PERFORMANCE = {
     {
       "id": "tylor-c",
       "team": "Silence of the Lamb",
-      "matchup": "1&mid2=10",
+      "matchup": "1&mid2=7",
       "players": [
         [
           "Kirk Cousins",
           "QB",
-          10.24
-        ],
-        [
-          "Javonte Williams",
-          "RB",
-          36.3
-        ],
-        [
-          "Ollie Gordon II",
-          "RB",
-          18.3
-        ],
-        [
-          "CeeDee Lamb",
-          "WR",
-          23.4
-        ],
-        [
-          "Drake London",
-          "WR",
-          19.8
-        ],
-        [
-          "Isaiah Likely",
-          "TE",
-          4
-        ],
-        [
-          "Jaxon Smith-Njigba",
-          "WR",
-          29.8
-        ],
-        [
-          "Spencer Shrader",
-          "K",
-          16.1
-        ],
-        [
-          "Buccaneers",
-          "DEF",
-          0
+          6.54
         ],
         [
           "Ashton Jeanty",
           "RB",
-          13.8
+          12.5
         ],
         [
-          "Jordan Mason",
-          "RB",
-          13.5
-        ],
-        [
-          "Jadarian Price",
-          "RB",
-          4.4
-        ],
-        [
-          "Corey Kiner",
-          "RB",
-          2.8
-        ],
-        [
-          "Darren Waller",
-          "TE",
-          2.4
-        ],
-        [
-          "49ers",
-          "DEF",
-          14
-        ]
-      ]
-    },
-    {
-      "id": "mickey-b",
-      "team": "Overdue Bills",
-      "matchup": "1&mid2=10",
-      "players": [
-        [
-          "Josh Allen",
-          "QB",
-          5.54
-        ],
-        [
-          "Chuba Hubbard",
-          "RB",
-          47
-        ],
-        [
-          "Blake Corum",
-          "RB",
-          31.5
-        ],
-        [
-          "Jalen Coker",
-          "WR",
-          31.2
-        ],
-        [
-          "KC Concepcion Jr.",
-          "WR",
-          11.3
-        ],
-        [
-          "Dalton Kincaid",
-          "TE",
-          3.3
-        ],
-        [
-          "Jacory Croskey-Merritt",
-          "RB",
-          15.7
-        ],
-        [
-          "Cairo Santos",
-          "K",
-          8
-        ],
-        [
-          "Broncos",
-          "DEF",
-          6
-        ],
-        [
-          "Adonai Mitchell",
-          "WR",
-          15.5
-        ],
-        [
-          "Tank Dell",
-          "WR",
-          10.4
-        ],
-        [
-          "Khalil Shakir",
-          "WR",
-          6.3
-        ],
-        [
-          "Justice Hill",
-          "RB",
-          14.5
-        ],
-        [
-          "Samaje Perine",
+          "Sione Vaki",
           "RB",
           6.4
         ],
         [
-          "Josh Cameron",
+          "Drake London",
           "WR",
-          10.8
+          29.6
+        ],
+        [
+          "Jaxon Smith-Njigba",
+          "WR",
+          45.1
+        ],
+        [
+          "Isaiah Likely",
+          "TE",
+          19.6
+        ],
+        [
+          "Josh Jacobs",
+          "RB",
+          18.1
+        ],
+        [
+          "Spencer Shrader",
+          "K",
+          8.9
+        ],
+        [
+          "Buccaneers",
+          "DEF",
+          12
+        ],
+        [
+          "Sam Darnold",
+          "QB",
+          29.36
+        ],
+        [
+          "CeeDee Lamb",
+          "WR",
+          0
+        ],
+        [
+          "Javonte Williams",
+          "RB",
+          0
+        ],
+        [
+          "Jordan Mason",
+          "RB",
+          11
+        ],
+        [
+          "Isiah Pacheco",
+          "RB",
+          8.7
+        ],
+        [
+          "49ers",
+          "DEF",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "jason-h",
+      "team": "Gotham Knights",
+      "matchup": "1&mid2=7",
+      "players": [
+        [
+          "Bryce Young",
+          "QB",
+          31.18
+        ],
+        [
+          "Travis Etienne Jr.",
+          "RB",
+          14.9
+        ],
+        [
+          "Woody Marks",
+          "RB",
+          8.5
+        ],
+        [
+          "Jameson Williams",
+          "WR",
+          34.5
+        ],
+        [
+          "Keenan Allen",
+          "WR",
+          5.9
+        ],
+        [
+          "Mike Gesicki",
+          "TE",
+          5.9
+        ],
+        [
+          "Rico Dowdle",
+          "RB",
+          4.5
+        ],
+        [
+          "Ka'imi Fairbairn",
+          "K",
+          15
+        ],
+        [
+          "Steelers",
+          "DEF",
+          4
+        ],
+        [
+          "David Montgomery",
+          "RB",
+          0
+        ],
+        [
+          "Chimere Dike",
+          "WR",
+          0
+        ],
+        [
+          "Bhayshul Tuten",
+          "RB",
+          13.9
+        ],
+        [
+          "Courtland Sutton",
+          "WR",
+          5.5
+        ],
+        [
+          "Elic Ayomanor",
+          "WR",
+          7.9
+        ],
+        [
+          "Treylon Burks",
+          "WR",
+          0
         ]
       ]
     },
     {
       "id": "nick-n",
       "team": "Beast Infection",
-      "matchup": "2&mid2=12",
+      "matchup": "2&mid2=6",
       "players": [
         [
           "C.J. Stroud",
           "QB",
-          27.54
+          14.26
         ],
         [
           "Dylan Sampson",
           "RB",
-          6.1
+          16.1
         ],
         [
           "Rhamondre Stevenson",
           "RB",
-          45
+          7.5
         ],
         [
           "Makai Lemon",
           "WR",
-          16.1
-        ],
-        [
-          "Antonio Williams",
-          "WR",
-          7.2
-        ],
-        [
-          "Chig Okonkwo",
-          "TE",
-          6.8
+          8.7
         ],
         [
           "Emeka Egbuka",
           "WR",
-          20.4
+          8.9
+        ],
+        [
+          "Chig Okonkwo",
+          "TE",
+          4.2
+        ],
+        [
+          "Malachi Fields",
+          "WR",
+          0
         ],
         [
           "Chris Boswell",
           "K",
-          11
+          12.2
         ],
         [
           "Chargers",
           "DEF",
+          14
+        ],
+        [
+          "Antonio Williams",
+          "WR",
           0
         ],
         [
           "Mike Washington Jr.",
           "RB",
-          1.9
-        ],
-        [
-          "Xavier Hutchinson",
-          "WR",
-          2.1
-        ],
-        [
-          "Seth McGowan",
-          "RB",
-          0
+          5.8
         ],
         [
           "Germie Bernard",
           "WR",
-          6.8
+          5.6
         ],
         [
           "Tyler Shough",
           "QB",
-          14.22
+          0
         ],
         [
-          "A.J. Brown",
-          "WR",
-          0
-        ]
-      ]
-    },
-    {
-      "id": "dusty-d",
-      "team": "West Coast",
-      "matchup": "2&mid2=12",
-      "players": [
-        [
-          "Jordan Love",
+          "Anthony Richardson Sr.",
           "QB",
-          10.62
+          26.5
         ],
         [
-          "Saquon Barkley",
-          "RB",
-          0.7
-        ],
-        [
-          "Kenny Gainwell",
-          "RB",
-          6.3
-        ],
-        [
-          "Malik Nabers",
-          "WR",
-          11.7
-        ],
-        [
-          "Deebo Samuel Sr.",
-          "WR",
-          16.9
-        ],
-        [
-          "Tucker Kraft",
-          "TE",
-          3.4
-        ],
-        [
-          "Josh Downs",
-          "WR",
-          2.3
-        ],
-        [
-          "Jason Sanders",
-          "K",
-          11.9
-        ],
-        [
-          "Bengals",
-          "DEF",
-          8
-        ],
-        [
-          "Parker Washington",
-          "WR",
-          0
-        ],
-        [
-          "Dalton Schultz",
-          "TE",
-          11.6
-        ],
-        [
-          "Cam Ward",
+          "Shedeur Sanders",
           "QB",
-          24.42
-        ],
-        [
-          "Hunter Henry",
-          "TE",
-          8.8
-        ],
-        [
-          "Xavier Worthy",
-          "WR",
-          0
-        ],
-        [
-          "Rams",
-          "DEF",
-          11
-        ]
-      ]
-    },
-    {
-      "id": "chris-m",
-      "team": "Chris’s Team",
-      "matchup": "3&mid2=6",
-      "players": [
-        [
-          "Caleb Williams",
-          "QB",
-          28.3
-        ],
-        [
-          "D'Andre Swift",
-          "RB",
-          29.2
-        ],
-        [
-          "Emmett Johnson",
-          "RB",
-          19.6
-        ],
-        [
-          "Ja'Marr Chase",
-          "WR",
-          2.5
-        ],
-        [
-          "Christian Watson",
-          "WR",
-          16.5
-        ],
-        [
-          "Harold Fannin Jr.",
-          "TE",
-          10.9
-        ],
-        [
-          "Jonah Coleman",
-          "RB",
-          15.2
-        ],
-        [
-          "Dominic Zvada",
-          "K",
-          9.5
-        ],
-        [
-          "Giants",
-          "DEF",
-          7
-        ],
-        [
-          "Carnell Tate",
-          "WR",
-          25.1
-        ],
-        [
-          "Rashee Rice",
-          "WR",
-          3.9
-        ],
-        [
-          "Kaelon Black",
-          "RB",
-          0.6
-        ],
-        [
-          "Ryan Flournoy",
-          "WR",
-          0
-        ],
-        [
-          "Kyle Monangai",
-          "RB",
-          15.9
-        ],
-        [
-          "Lions",
-          "DEF",
-          4
+          15.7
         ]
       ]
     },
     {
       "id": "brett-d",
       "team": "DonkeyWoodDean",
-      "matchup": "3&mid2=6",
+      "matchup": "2&mid2=6",
       "players": [
         [
           "Jared Goff",
           "QB",
-          19.82
-        ],
-        [
-          "Jahmyr Gibbs",
-          "RB",
-          51.2
+          25.84
         ],
         [
           "Bucky Irving",
           "RB",
-          32.7
-        ],
-        [
-          "Amon-Ra St. Brown",
-          "WR",
-          24.6
-        ],
-        [
-          "Chris Olave",
-          "WR",
-          22.9
-        ],
-        [
-          "Sam LaPorta",
-          "TE",
-          14.4
-        ],
-        [
-          "Zay Flowers",
-          "WR",
-          25
-        ],
-        [
-          "Will Reichard",
-          "K",
-          4
-        ],
-        [
-          "Vikings",
-          "DEF",
-          18
-        ],
-        [
-          "Garrett Wilson",
-          "WR",
-          11.4
+          9.8
         ],
         [
           "Jaylen Warren",
           "RB",
-          5.6
+          9.4
+        ],
+        [
+          "Amon-Ra St. Brown",
+          "WR",
+          25.2
+        ],
+        [
+          "Zay Flowers",
+          "WR",
+          21.8
+        ],
+        [
+          "Sam LaPorta",
+          "TE",
+          5.8
+        ],
+        [
+          "Chris Olave",
+          "WR",
+          30.6
+        ],
+        [
+          "Will Reichard",
+          "K",
+          6.7
+        ],
+        [
+          "Vikings",
+          "DEF",
+          11
+        ],
+        [
+          "Jahmyr Gibbs",
+          "RB",
+          0
+        ],
+        [
+          "Garrett Wilson",
+          "WR",
+          9.6
         ],
         [
           "Keon Coleman",
           "WR",
-          0
+          2.5
         ],
         [
           "Brian Thomas Jr.",
           "WR",
-          1.7
+          2
         ],
         [
           "Matthew Stafford",
           "QB",
-          4.6
+          7.04
         ],
         [
           "Jaylin Noel",
@@ -507,131 +343,49 @@ const CHQ_TEAM_PERFORMANCE = {
       ]
     },
     {
-      "id": "dan-e",
-      "team": "Daniel’s Primo Team",
-      "matchup": "4&mid2=9",
+      "id": "chris-m",
+      "team": "Chris’s Team",
+      "matchup": "3&mid2=11",
       "players": [
         [
-          "Bo Nix",
+          "Caleb Williams",
           "QB",
-          3.46
+          17.88
         ],
         [
-          "Tony Pollard",
+          "Jonah Coleman",
           "RB",
-          14.2
+          10.9
         ],
         [
-          "Aaron Jones Sr.",
+          "Kyle Monangai",
           "RB",
-          14
+          16.2
         ],
         [
-          "DK Metcalf",
+          "Ja'Marr Chase",
           "WR",
-          12.6
+          15
         ],
         [
-          "Jakobi Meyers",
+          "Christian Watson",
           "WR",
-          12
+          16.8
         ],
         [
-          "T.J. Hockenson",
+          "Harold Fannin Jr.",
           "TE",
-          18.3
-        ],
-        [
-          "Trey McBride",
-          "TE",
-          18.7
-        ],
-        [
-          "Evan McPherson",
-          "K",
-          9.5
-        ],
-        [
-          "Commanders",
-          "DEF",
-          20
-        ],
-        [
-          "Malik Washington",
-          "WR",
-          3.3
-        ],
-        [
-          "Tyler Allgeier",
-          "RB",
-          16.6
-        ],
-        [
-          "Drake Maye",
-          "QB",
-          0
-        ],
-        [
-          "Puka Nacua",
-          "WR",
-          0
-        ],
-        [
-          "J.K. Dobbins",
-          "RB",
-          0
-        ],
-        [
-          "DeMario Douglas",
-          "WR",
-          4
-        ]
-      ]
-    },
-    {
-      "id": "mark-me",
-      "team": "Mels-16",
-      "matchup": "4&mid2=9",
-      "players": [
-        [
-          "Joe Burrow",
-          "QB",
-          19.14
-        ],
-        [
-          "Bijan Robinson",
-          "RB",
-          29.3
-        ],
-        [
-          "Derrick Henry",
-          "RB",
-          9.6
-        ],
-        [
-          "Jaylen Waddle",
-          "WR",
-          10.3
-        ],
-        [
-          "Tetairoa McMillan",
-          "WR",
-          13.7
-        ],
-        [
-          "Travis Kelce",
-          "TE",
-          11.1
-        ],
-        [
-          "Kyren Williams",
-          "RB",
           16.5
         ],
         [
-          "Tyler Bass",
+          "Carnell Tate",
+          "WR",
+          26.2
+        ],
+        [
+          "Jake Bates",
           "K",
-          12.1
+          9.8
         ],
         [
           "Browns",
@@ -639,279 +393,33 @@ const CHQ_TEAM_PERFORMANCE = {
           7
         ],
         [
-          "Breece Hall",
+          "D'Andre Swift",
           "RB",
-          2.3
-        ],
-        [
-          "Tee Higgins",
-          "WR",
           0
         ],
         [
-          "Rome Odunze",
+          "Emmett Johnson",
+          "RB",
+          0.4
+        ],
+        [
+          "Rashee Rice",
           "WR",
-          26.7
+          5.5
         ],
         [
-          "Tyler Warren",
-          "TE",
-          12.3
-        ],
-        [
-          "Brock Purdy",
-          "QB",
-          0
-        ],
-        [
-          "Zach Charbonnet",
+          "Kaelon Black",
           "RB",
-          10
-        ]
-      ]
-    },
-    {
-      "id": "dillon-m",
-      "team": "Dillon’s Team",
-      "matchup": "5&mid2=7",
-      "players": [
-        [
-          "Jayden Daniels",
-          "QB",
-          8.1
-        ],
-        [
-          "Chase Brown",
-          "RB",
-          4
-        ],
-        [
-          "James Cook III",
-          "RB",
-          22.5
-        ],
-        [
-          "DJ Moore",
-          "WR",
-          3.5
-        ],
-        [
-          "Mike Evans",
-          "WR",
-          5.9
-        ],
-        [
-          "George Kittle",
-          "TE",
-          13.5
-        ],
-        [
-          "Quinshon Judkins",
-          "RB",
-          8.6
-        ],
-        [
-          "Chase McLaughlin",
-          "K",
-          2
-        ],
-        [
-          "Jets",
-          "DEF",
           13
         ],
         [
-          "Stefon Diggs",
+          "Ryan Flournoy",
           "WR",
-          13.6
-        ],
-        [
-          "Jordyn Tyson",
-          "WR",
-          6.8
-        ],
-        [
-          "J.J. McCarthy",
-          "QB",
-          13.62
-        ],
-        [
-          "Kenyon Sadiq",
-          "TE",
-          2.9
-        ],
-        [
-          "Pat Bryant",
-          "WR",
-          8.2
-        ],
-        [
-          "Jack Bech",
-          "WR",
-          1.3
-        ]
-      ]
-    },
-    {
-      "id": "jason-h",
-      "team": "Gotham Knights",
-      "matchup": "5&mid2=7",
-      "players": [
-        [
-          "Bryce Young",
-          "QB",
-          23.16
-        ],
-        [
-          "Travis Etienne Jr.",
-          "RB",
-          11.9
-        ],
-        [
-          "Woody Marks",
-          "RB",
-          8.8
-        ],
-        [
-          "Jameson Williams",
-          "WR",
-          14
-        ],
-        [
-          "Courtland Sutton",
-          "WR",
-          1.4
-        ],
-        [
-          "Mike Gesicki",
-          "TE",
-          2.1
-        ],
-        [
-          "David Montgomery",
-          "RB",
-          6.9
-        ],
-        [
-          "Ka'imi Fairbairn",
-          "K",
-          19.1
-        ],
-        [
-          "Texans",
-          "DEF",
-          2
-        ],
-        [
-          "Baker Mayfield",
-          "QB",
-          19.92
-        ],
-        [
-          "Bhayshul Tuten",
-          "RB",
           0
         ],
         [
-          "Keenan Allen",
-          "WR",
-          3.3
-        ],
-        [
-          "Rico Dowdle",
-          "RB",
-          6.4
-        ],
-        [
-          "Elic Ayomanor",
-          "WR",
-          10.8
-        ],
-        [
-          "Steelers",
+          "Packers",
           "DEF",
-          28
-        ]
-      ]
-    },
-    {
-      "id": "mark-ma",
-      "team": "Mark’s Team",
-      "matchup": "8&mid2=11",
-      "players": [
-        [
-          "Patrick Mahomes",
-          "QB",
-          7.16
-        ],
-        [
-          "Christian McCaffrey",
-          "RB",
-          19.1
-        ],
-        [
-          "Cam Skattebo",
-          "RB",
-          7.3
-        ],
-        [
-          "Justin Jefferson",
-          "WR",
-          15.4
-        ],
-        [
-          "Nico Collins",
-          "WR",
-          19.2
-        ],
-        [
-          "AJ Barner",
-          "TE",
-          5.6
-        ],
-        [
-          "DeVonta Smith",
-          "WR",
-          46
-        ],
-        [
-          "Cam Little",
-          "K",
-          16.3
-        ],
-        [
-          "Bears",
-          "DEF",
-          2
-        ],
-        [
-          "Brock Bowers",
-          "TE",
-          0
-        ],
-        [
-          "Rachaad White",
-          "RB",
-          2.6
-        ],
-        [
-          "Caleb Douglas",
-          "WR",
-          7.9
-        ],
-        [
-          "Fernando Mendoza",
-          "QB",
-          11.96
-        ],
-        [
-          "Konata Mumpfield",
-          "WR",
-          10.9
-        ],
-        [
-          "Brandon Aiyuk",
-          "WR",
           0
         ]
       ]
@@ -919,82 +427,574 @@ const CHQ_TEAM_PERFORMANCE = {
     {
       "id": "jason-b",
       "team": "Slim Pickens",
-      "matchup": "8&mid2=11",
+      "matchup": "3&mid2=11",
       "players": [
         [
-          "Dak Prescott",
+          "Trevor Lawrence",
           "QB",
-          26.54
-        ],
-        [
-          "Jonathan Taylor",
-          "RB",
-          35.9
-        ],
-        [
-          "Chris Rodriguez Jr.",
-          "RB",
-          21.8
-        ],
-        [
-          "Matthew Golden",
-          "WR",
-          4.9
-        ],
-        [
-          "Luther Burden III",
-          "WR",
-          7.5
-        ],
-        [
-          "Colston Loveland",
-          "TE",
-          -0.5
-        ],
-        [
-          "George Pickens",
-          "WR",
-          11.7
-        ],
-        [
-          "Brandon Aubrey",
-          "K",
-          10.9
-        ],
-        [
-          "Patriots",
-          "DEF",
-          12
+          8.2
         ],
         [
           "Omarion Hampton",
           "RB",
-          22.9
+          12.9
+        ],
+        [
+          "Jonathan Taylor",
+          "RB",
+          26.5
+        ],
+        [
+          "Luther Burden III",
+          "WR",
+          14.1
         ],
         [
           "Ladd McConkey",
           "WR",
-          5.8
-        ],
-        [
-          "Braelon Allen",
-          "RB",
-          8.4
-        ],
-        [
-          "Trevor Lawrence",
-          "QB",
-          16.42
+          18
         ],
         [
           "Brenton Strange",
           "TE",
-          10.8
+          0
         ],
         [
-          "Cade Otton",
+          "Matthew Golden",
+          "WR",
+          25.4
+        ],
+        [
+          "Joey Slye",
+          "K",
+          6.1
+        ],
+        [
+          "Eagles",
+          "DEF",
+          4
+        ],
+        [
+          "George Pickens",
+          "WR",
+          0
+        ],
+        [
+          "Colston Loveland",
+          "TE",
+          0
+        ],
+        [
+          "Dak Prescott",
+          "QB",
+          0
+        ],
+        [
+          "Braelon Allen",
+          "RB",
+          8.3
+        ],
+        [
+          "Xavier Restrepo",
+          "WR",
+          5.9
+        ],
+        [
+          "Chiefs",
+          "DEF",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "dan-e",
+      "team": "Daniel’s Primo Team",
+      "matchup": "4&mid2=12",
+      "players": [
+        [
+          "Joe Milton",
+          "QB",
+          2.96
+        ],
+        [
+          "Tony Pollard",
+          "RB",
+          24.8
+        ],
+        [
+          "Aaron Jones Sr.",
+          "RB",
+          9.7
+        ],
+        [
+          "DK Metcalf",
+          "WR",
+          12.1
+        ],
+        [
+          "Jakobi Meyers",
+          "WR",
+          23.8
+        ],
+        [
+          "Tyler Higbee",
+          "TE",
+          6.7
+        ],
+        [
+          "T.J. Hockenson",
+          "TE",
+          9.8
+        ],
+        [
+          "Evan McPherson",
+          "K",
+          18
+        ],
+        [
+          "Texans",
+          "DEF",
+          5
+        ],
+        [
+          "Trey McBride",
+          "TE",
+          0
+        ],
+        [
+          "Tyler Allgeier",
+          "RB",
+          0
+        ],
+        [
+          "Malik Washington",
+          "WR",
+          0
+        ],
+        [
+          "J.K. Dobbins",
+          "RB",
+          10.7
+        ],
+        [
+          "DeMario Douglas",
+          "WR",
+          8.1
+        ],
+        [
+          "RJ Harvey",
+          "RB",
+          15.1
+        ]
+      ]
+    },
+    {
+      "id": "dusty-d",
+      "team": "West Coast",
+      "matchup": "4&mid2=12",
+      "players": [
+        [
+          "Jordan Love",
+          "QB",
+          29.28
+        ],
+        [
+          "Saquon Barkley",
+          "RB",
+          6.1
+        ],
+        [
+          "Ameer Abdullah",
+          "RB",
+          0
+        ],
+        [
+          "Malik Nabers",
+          "WR",
+          13.6
+        ],
+        [
+          "Xavier Worthy",
+          "WR",
+          0
+        ],
+        [
+          "Tucker Kraft",
+          "TE",
+          8.7
+        ],
+        [
+          "Josh Downs",
+          "WR",
+          3.7
+        ],
+        [
+          "Jason Myers",
+          "K",
+          8
+        ],
+        [
+          "Bengals",
+          "DEF",
+          15
+        ],
+        [
+          "Parker Washington",
+          "WR",
+          0
+        ],
+        [
+          "Deebo Samuel Sr.",
+          "WR",
+          14.2
+        ],
+        [
+          "Dalton Schultz",
+          "TE",
+          6.1
+        ],
+        [
+          "Cam Ward",
+          "QB",
+          21.54
+        ],
+        [
+          "Hunter Henry",
+          "TE",
+          7.3
+        ],
+        [
+          "Rams",
+          "DEF",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "dillon-m",
+      "team": "Dillon’s Team",
+      "matchup": "5&mid2=9",
+      "players": [
+        [
+          "Jayden Daniels",
+          "QB",
+          14.66
+        ],
+        [
+          "Chase Brown",
+          "RB",
+          21
+        ],
+        [
+          "James Cook III",
+          "RB",
+          26.7
+        ],
+        [
+          "Mike Evans",
+          "WR",
+          2.8
+        ],
+        [
+          "DJ Moore",
+          "WR",
+          20
+        ],
+        [
+          "George Kittle",
           "TE",
           11
+        ],
+        [
+          "Empty slot",
+          "W/R/T",
+          0
+        ],
+        [
+          "Chase McLaughlin",
+          "K",
+          3
+        ],
+        [
+          "Cardinals",
+          "DEF",
+          0
+        ],
+        [
+          "Stefon Diggs",
+          "WR",
+          8.8
+        ],
+        [
+          "Jordyn Tyson",
+          "WR",
+          11.6
+        ],
+        [
+          "Kenyon Sadiq",
+          "TE",
+          4.4
+        ],
+        [
+          "Pat Bryant",
+          "WR",
+          17.9
+        ],
+        [
+          "Denzel Boston",
+          "WR",
+          3.2
+        ],
+        [
+          "Jets",
+          "DEF",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "mark-me",
+      "team": "Mels-16",
+      "matchup": "5&mid2=9",
+      "players": [
+        [
+          "Joe Burrow",
+          "QB",
+          14.68
+        ],
+        [
+          "Bijan Robinson",
+          "RB",
+          14.4
+        ],
+        [
+          "Zach Charbonnet",
+          "RB",
+          16.9
+        ],
+        [
+          "Tetairoa McMillan",
+          "WR",
+          18.1
+        ],
+        [
+          "Tee Higgins",
+          "WR",
+          7.6
+        ],
+        [
+          "Travis Kelce",
+          "TE",
+          26
+        ],
+        [
+          "Derrick Henry",
+          "RB",
+          8.6
+        ],
+        [
+          "Tyler Bass",
+          "K",
+          4
+        ],
+        [
+          "Seahawks",
+          "DEF",
+          16
+        ],
+        [
+          "Rome Odunze",
+          "WR",
+          10.3
+        ],
+        [
+          "Kyren Williams",
+          "RB",
+          3.5
+        ],
+        [
+          "Jaylen Waddle",
+          "WR",
+          9.7
+        ],
+        [
+          "Breece Hall",
+          "RB",
+          8.6
+        ],
+        [
+          "Tyler Warren",
+          "TE",
+          6.4
+        ],
+        [
+          "Brock Purdy",
+          "QB",
+          19.48
+        ]
+      ]
+    },
+    {
+      "id": "mark-ma",
+      "team": "Mark’s Team",
+      "matchup": "8&mid2=10",
+      "players": [
+        [
+          "Patrick Mahomes",
+          "QB",
+          15.92
+        ],
+        [
+          "Christian McCaffrey",
+          "RB",
+          13.6
+        ],
+        [
+          "Kenneth Walker III",
+          "RB",
+          10.5
+        ],
+        [
+          "Justin Jefferson",
+          "WR",
+          15.3
+        ],
+        [
+          "Nico Collins",
+          "WR",
+          15.3
+        ],
+        [
+          "Brock Bowers",
+          "TE",
+          8.5
+        ],
+        [
+          "DeVonta Smith",
+          "WR",
+          0
+        ],
+        [
+          "Cam Little",
+          "K",
+          8
+        ],
+        [
+          "Bears",
+          "DEF",
+          2
+        ],
+        [
+          "AJ Barner",
+          "TE",
+          2
+        ],
+        [
+          "Caleb Douglas",
+          "WR",
+          12.4
+        ],
+        [
+          "Fernando Mendoza",
+          "QB",
+          10.34
+        ],
+        [
+          "Konata Mumpfield",
+          "WR",
+          9.7
+        ],
+        [
+          "Austin Ekeler",
+          "RB",
+          9.8
+        ],
+        [
+          "Cam Skattebo",
+          "RB",
+          6.2
+        ]
+      ]
+    },
+    {
+      "id": "mickey-b",
+      "team": "Overdue Bills",
+      "matchup": "8&mid2=10",
+      "players": [
+        [
+          "Josh Allen",
+          "QB",
+          36.14
+        ],
+        [
+          "Chuba Hubbard",
+          "RB",
+          42.5
+        ],
+        [
+          "Blake Corum",
+          "RB",
+          12.1
+        ],
+        [
+          "Jalen Coker",
+          "WR",
+          17
+        ],
+        [
+          "KC Concepcion Jr.",
+          "WR",
+          16.9
+        ],
+        [
+          "Dalton Kincaid",
+          "TE",
+          7.8
+        ],
+        [
+          "Jacory Croskey-Merritt",
+          "RB",
+          17.4
+        ],
+        [
+          "Cairo Santos",
+          "K",
+          14.4
+        ],
+        [
+          "Broncos",
+          "DEF",
+          1
+        ],
+        [
+          "Khalil Shakir",
+          "WR",
+          21.3
+        ],
+        [
+          "Adonai Mitchell",
+          "WR",
+          7.1
+        ],
+        [
+          "Justice Hill",
+          "RB",
+          12.9
+        ],
+        [
+          "Samaje Perine",
+          "RB",
+          3.1
+        ],
+        [
+          "Emanuel Wilson",
+          "RB",
+          7.2
+        ],
+        [
+          "Harrison Wallace III",
+          "WR",
+          0
         ]
       ]
     }

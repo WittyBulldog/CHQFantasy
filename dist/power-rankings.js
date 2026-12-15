@@ -1,7 +1,9 @@
 // Shared by the static page builder and the edition selector.
 (function (root) {
   const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const showsMovement = edition => !edition.tiers && !edition.playoffs;
   function editionNote(edition, previous) {
+    if (edition.playoffs) return 'Championship bracket teams only.';
     return edition.tiers ? 'Grouped by tier • Teams shown in the Commish’s listed order.' : previous ? `Movement since ${previous.label.toLowerCase()}.` : 'First edition • Everyone starts even.';
   }
   function render(edition, previous) {
@@ -18,10 +20,11 @@
       const state = delta > 0 ? 'up' : delta < 0 ? 'down' : 'even';
       const label = previous && oldRank === undefined ? 'New' : delta > 0 ? `+${delta}` : delta < 0 ? String(delta) : '— Even';
       const accessible = delta ? `${delta > 0 ? 'Up' : 'Down'} ${Math.abs(delta)} ${Math.abs(delta) === 1 ? 'place' : 'places'}` : label;
-      return `<li><article class="ranking-card${team.displayRank ? ' custom-rank' : ''}"><div class="ranking-number" aria-label="Rank ${escape(displayRank)}">${escape(displayRank)}</div><div class="ranking-copy"><div class="ranking-title"><h2>${escape(team.name)}</h2><span class="movement ${state}" aria-label="${escape(accessible)}">${label}</span></div>${team.comment ? `<p>${escape(team.comment)}</p>` : ''}</div></article>${team.breakAfter ? `<p class="tier-break">${escape(team.breakAfter)}</p>` : ''}</li>`;
+      const movement = showsMovement(edition) ? `<span class="movement ${state}" aria-label="${escape(accessible)}">${label}</span>` : '';
+      return `<li><article class="ranking-card${team.displayRank ? ' custom-rank' : ''}"><div class="ranking-number" aria-label="Rank ${escape(displayRank)}">${escape(displayRank)}</div><div class="ranking-copy"><div class="ranking-title"><h2>${escape(team.name)}</h2>${movement}</div>${team.comment ? `<p>${escape(team.comment)}</p>` : ''}</div></article>${team.breakAfter ? `<p class="tier-break">${escape(team.breakAfter)}</p>` : ''}</li>`;
     }).join('\n');
   }
-  if (typeof module !== 'undefined' && module.exports) module.exports = { render, editionNote };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { render, editionNote, showsMovement };
   else {
     const editions = root.POWER_RANKINGS.editions;
     const select = document.getElementById('ranking-edition');
@@ -31,7 +34,7 @@
       const previous = editions[index - 1]?.season === edition.season ? editions[index - 1] : undefined;
       document.getElementById('rankings').innerHTML = render(edition, previous);
       document.getElementById('edition-note').textContent = editionNote(edition, previous);
-      document.getElementById('ranking-legend').hidden = Boolean(edition.tiers);
+      document.getElementById('ranking-legend').hidden = !showsMovement(edition);
     });
   }
 })(typeof window !== 'undefined' ? window : globalThis);

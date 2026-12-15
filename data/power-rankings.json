@@ -575,6 +575,38 @@
           "name": "Gotham Knights"
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "label": "Playoff Edition",
+      "playoffs": true,
+      "teams": [
+        {
+          "id": "brett-d",
+          "name": "DonkeyWoodDean"
+        },
+        {
+          "id": "mark-me",
+          "name": "Mels-16"
+        },
+        {
+          "id": "mickey-b",
+          "name": "OverDueBills"
+        },
+        {
+          "id": "tylor-c",
+          "name": "Silence of the Lamb"
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris's Team"
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark's Team"
+        }
+      ]
     }
   ]
 }

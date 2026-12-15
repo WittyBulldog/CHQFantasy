@@ -1,4 +1,4 @@
-// Yahoo results through Week 12 verified December 1, 2026; Week 12 corrections may apply through December 3.
+// Yahoo scoring through Week 14 verified December 15, 2026.
 const CHQ_SEASON_AWARDS = {
   "season": 2026,
   "weeks": [
@@ -827,6 +827,144 @@ const CHQ_SEASON_AWARDS = {
           "id": "jason-b",
           "name": "Jason B",
           "points": 130.74
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "phase": "Regular season",
+      "complete": true,
+      "label": "Week 13 • final results",
+      "source": "https://football.fantasysports.yahoo.com/f1/317429?matchup_week=13",
+      "scores": [
+        {
+          "id": "tylor-c",
+          "name": "Tylor C",
+          "points": 113.28
+        },
+        {
+          "id": "dillon-m",
+          "name": "Dillon M",
+          "points": 84.8
+        },
+        {
+          "id": "nick-n",
+          "name": "Nick N",
+          "points": 74.02
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris M",
+          "points": 157.36
+        },
+        {
+          "id": "dan-e",
+          "name": "Dan E",
+          "points": 111.6
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark Ma",
+          "points": 160.3
+        },
+        {
+          "id": "brett-d",
+          "name": "Brett D",
+          "points": 109.32
+        },
+        {
+          "id": "jason-h",
+          "name": "Jason H",
+          "points": 85
+        },
+        {
+          "id": "mark-me",
+          "name": "Mark Me",
+          "points": 145.14
+        },
+        {
+          "id": "mickey-b",
+          "name": "Mickey B",
+          "points": 119.28
+        },
+        {
+          "id": "jason-b",
+          "name": "Jason B",
+          "points": 87.36
+        },
+        {
+          "id": "dusty-d",
+          "name": "Dusty D",
+          "points": 113.66
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "phase": "Regular season",
+      "complete": true,
+      "label": "Week 14 • final results",
+      "source": "https://football.fantasysports.yahoo.com/f1/317429?matchup_week=14",
+      "scores": [
+        {
+          "id": "tylor-c",
+          "name": "Tylor C",
+          "points": 158.74
+        },
+        {
+          "id": "jason-h",
+          "name": "Jason H",
+          "points": 124.38
+        },
+        {
+          "id": "nick-n",
+          "name": "Nick N",
+          "points": 85.86
+        },
+        {
+          "id": "brett-d",
+          "name": "Brett D",
+          "points": 146.14
+        },
+        {
+          "id": "chris-m",
+          "name": "Chris M",
+          "points": 136.28
+        },
+        {
+          "id": "jason-b",
+          "name": "Jason B",
+          "points": 115.2
+        },
+        {
+          "id": "dan-e",
+          "name": "Dan E",
+          "points": 112.86
+        },
+        {
+          "id": "dusty-d",
+          "name": "Dusty D",
+          "points": 84.38
+        },
+        {
+          "id": "dillon-m",
+          "name": "Dillon M",
+          "points": 99.16
+        },
+        {
+          "id": "mark-me",
+          "name": "Mark Me",
+          "points": 126.28
+        },
+        {
+          "id": "mark-ma",
+          "name": "Mark Ma",
+          "points": 89.12
+        },
+        {
+          "id": "mickey-b",
+          "name": "Mickey B",
+          "points": 165.24
         }
       ]
     }

@@ -9,6 +9,7 @@ const results=html.match(/<h2 id="(week-\d+-results-heading)">/);
 if(!results)throw Error('Latest weekly results not found.');
 html=html.replace(/<details class="season-awards"(?: id="weekly-archives")?><summary>(Week \d+ recap archive)/,'<details class="season-awards" id="weekly-archives"><summary>$1');
 const links=[['weekly-highlights','Highlights'],[results[1],'Results'],['all-play-heading','All-Team Records'],['performance-heading','Team Performance'],['season-awards-heading','Season Awards'],['weekly-archives','Past Weeks']];
+if(html.includes('id="playoff-preview"')) links.unshift(['playoff-preview','Playoffs']);
 for(const [id] of links)if(!html.includes(`id="${id}"`))throw Error('Missing weekly jump target: '+id);
 const start='<!-- WEEKLY JUMPS START -->',end='<!-- WEEKLY JUMPS END -->';
 const nav=`${start}\n<nav class="weekly-jumps" aria-label="Jump to a section on this page"><span class="weekly-jumps-label">Jump to</span><div class="weekly-jumps-links">${links.map(([id,label])=>`<a href="#${id}">${label}</a>`).join('')}</div></nav>\n${end}`;

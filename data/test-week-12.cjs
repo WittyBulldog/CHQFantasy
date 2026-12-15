@@ -1,6 +1,8 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
-const awards=require('../season-awards-data.js'),current=require('../team-performance-data.js'),{calculateTeamPerformance,combineTeamPerformance}=require('../team-performance.js');
-const history=Array.from({length:12},(_,i)=>i+1).map(w=>w===12?current:require(`./team-performance-week-${w}.js`));
+const allAwards=require('../season-awards-data.js'),latest=require('../team-performance-data.js'),{calculateTeamPerformance,combineTeamPerformance}=require('../team-performance.js');
+const awards={...allAwards,weeks:allAwards.weeks.filter(w=>w.week<=12)};
+const history=Array.from({length:12},(_,i)=>i+1).map(w=>w===latest.week?latest:require(`./team-performance-week-${w}.js`));
+const current=history.at(-1);
 assert.deepEqual(awards.weeks.filter(w=>w.complete).map(w=>w.week),Array.from({length:12},(_,i)=>i+1));
 for(const week of history)assert.equal(calculateTeamPerformance(week,awards).length,12);
 assert.equal(current.week,12);
@@ -37,10 +39,10 @@ for(const [id,[wins,losses,pf,pa]] of Object.entries(expected)){
 const combined=combineTeamPerformance(history,awards);assert.ok(combined.every(t=>t.weeks.length===12));
 const allPlay=require('./all-play-records.cjs').calculateAllPlay(awards,current.teams);
 assert.equal(allPlay.weeks.length,12);assert.ok(allPlay.rows.every(t=>t.wins+t.losses+t.ties===132));
-const scope={};vm.runInNewContext(fs.readFileSync('team-performance-history.js','utf8')+';globalThis.count=CHQ_TEAM_PERFORMANCE_WEEKS.length;',scope);assert.equal(scope.count,12);
+const scope={};vm.runInNewContext(fs.readFileSync('team-performance-history.js','utf8')+';globalThis.count=CHQ_TEAM_PERFORMANCE_WEEKS.length;',scope);assert.equal(scope.count,allAwards.weeks.filter(w=>w.complete).length);
 const html=fs.readFileSync('weekly-updates.html','utf8');
-assert.ok(html.includes('Week 12 Highlights'));assert.ok(html.includes('scope="colgroup" colspan="12"'));
-assert.ok(html.includes('href="#week-12-results-heading"'));assert.ok(html.includes('212.62'));
+assert.ok(html.includes('Week 12 Highlights'));assert.ok(html.includes(`scope="colgroup" colspan="${scope.count}"`));
+assert.ok(html.includes('id="week-12-results-heading"'));assert.ok(html.includes('212.62'));
 for(let n=1;n<=11;n++)assert.ok(html.includes(`Week ${n} recap archive`));
 const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
 assert.equal(fs.readFileSync('dist/weekly-updates.html','utf8'),html);
