@@ -1,6 +1,6 @@
 const GROUPS = [
   {label:'This Week',links:[['weekly-updates.html','Weekly Updates'],['matchup.html','Matchup of the Week'],['power-rankings.html','Power Rankings']]},
-  {label:'League',links:[['median-standings.html','Median Standings'],['players.html','Players'],['rules.html','Rules'],['payouts.html','Payouts']]},
+  {label:'League',links:[['median-standings.html','Median Standings'],['players.html','Players'],['rules.html','Rules'],['rule-proposals.html','2027 Rule Proposals'],['payouts.html','Payouts']]},
   {label:'Records & History',links:[['records.html','Records'],['career.html','Career Records'],['history.html','History']]},
   {label:'League Fun',links:[['quotes.html','Quotes'],['punishment-poll.html','Punishment Poll']]}
 ];

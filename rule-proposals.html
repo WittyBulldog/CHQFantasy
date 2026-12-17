@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHQ Fantasy Keeper League — 2027 Rule Proposals</title>
+  <style>
+    :root {
+      --bg:#080b12; --panel:#101621; --line:#273143; --text:#f5f7fb;
+      --muted:#9ca8bb; --gold:#f5c451; --gold2:#ffe39a;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--text); background:radial-gradient(circle at 50% 0,rgba(245,196,81,.08),transparent 35rem),var(--bg); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .container { width:min(1180px,calc(100% - 32px)); margin:auto; }
+    header { border-bottom:1px solid var(--line); background:linear-gradient(135deg,#0b0f18,#151b28); }
+    .nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+    .brand { font-size:14px; font-weight:900; letter-spacing:.08em; }
+    .brand span { color:var(--gold); }
+    .navlinks { display:flex; gap:18px; color:var(--muted); font-size:13px; }
+    .hero { padding:48px 0 52px; text-align:center; }
+    .kicker { display:inline-block; color:var(--gold2); border:1px solid rgba(245,196,81,.28); background:rgba(245,196,81,.06); border-radius:999px; padding:7px 12px; font-size:11px; font-weight:900; text-transform:uppercase; letter-spacing:.14em; }
+    .hero h1 { margin:16px 0; font-size:clamp(34px,7vw,68px); line-height:1.05; letter-spacing:-.04em; }
+    .hero p { max-width:650px; margin:auto; color:var(--muted); line-height:1.7; }
+    main { padding:40px 0 64px; }
+    .proposal-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin:0; padding:0; list-style:none; }
+    .proposal-card { display:flex; flex-direction:column; min-width:0; padding:28px; border:1px solid var(--line); border-radius:16px; background:linear-gradient(145deg,#151e2c,#0d141e); }
+    .proposal-heading { display:flex; align-items:center; gap:14px; }
+    .proposal-number { display:grid; place-items:center; flex:0 0 42px; height:42px; border-radius:10px; color:var(--gold); background:rgba(245,196,81,.09); font-size:19px; font-weight:900; }
+    .proposal-card h2 { margin:0; font-size:clamp(22px,3vw,27px); letter-spacing:-.025em; }
+    .proposal-card p { color:var(--muted); font-size:15px; line-height:1.7; margin:16px 0; }
+    .proposal-card dl { margin:0; padding-top:16px; border-top:1px solid var(--line); }
+    .proposal-card dt { color:var(--gold2); font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; }
+    .proposal-card dd { margin:8px 0 0; line-height:1.6; }
+    .proposal-link { display:inline-block; align-self:flex-start; margin-top:18px; color:var(--gold2); text-decoration:underline; text-underline-offset:3px; font-size:14px; }
+    .proposal-link:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    footer { border-top:1px solid var(--line); padding:26px 0 36px; text-align:center; color:var(--muted); font-size:12px; line-height:1.7; }
+    @media(max-width:650px) { .hero { padding:32px 0 36px; } main { padding:28px 0 44px; } .proposal-grid { grid-template-columns:minmax(0,1fr); } .proposal-card { padding:20px; } }
+  </style>
+  <link rel="stylesheet" href="mobile-nav.css">
+  <script src="mobile-nav.js" defer></script>
+</head>
+<body>
+  <header><div class="container">
+    <nav class="nav" aria-label="Main navigation">
+  <div class="brand">CHQ <span>FANTASY</span> KEEPER LEAGUE</div>
+  <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation menu" hidden>
+    <span class="nav-toggle-icon" aria-hidden="true"><span></span></span><span>Menu</span>
+  </button>
+  <div class="navlinks" id="site-navigation">
+    <a href="index.html">Home</a>
+    <details class="nav-group"><summary>This Week<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="weekly-updates.html">Weekly Updates</a>
+<a href="matchup.html">Matchup of the Week</a>
+<a href="power-rankings.html">Power Rankings</a></div></details>
+<details class="nav-group active-group"><summary>League<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="median-standings.html">Median Standings</a>
+<a href="players.html">Players</a>
+<a href="rules.html">Rules</a>
+<a href="rule-proposals.html" class="active-nav" aria-current="page">2027 Rule Proposals</a>
+<a href="payouts.html">Payouts</a></div></details>
+<details class="nav-group"><summary>Records &amp; History<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="records.html">Records</a>
+<a href="career.html">Career Records</a>
+<a href="history.html">History</a></div></details>
+<details class="nav-group"><summary>League Fun<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="quotes.html">Quotes</a>
+<a href="punishment-poll.html">Punishment Poll</a></div></details>
+  </div>
+</nav>
+    <div class="hero">
+      <div class="kicker">2027 Season • For discussion</div>
+      <h1>2027 RULE PROPOSALS</h1>
+      <p>Potential changes for the upcoming season. Each proposal is open for league discussion and approval.</p>
+    </div>
+  </div></header>
+  <main class="container">
+    <ol class="proposal-grid" aria-label="Proposed rule changes">
+      <li class="proposal-card">
+        <div class="proposal-heading"><span class="proposal-number" aria-hidden="true">01</span><h2>Add a Superflex</h2></div>
+        <p>Add a starting Superflex position that can be filled by a quarterback, running back, wide receiver or tight end.</p>
+        <dl><dt>What changes</dt><dd>Teams can start a second quarterback, increasing the value of QB depth and giving managers another lineup decision each week.</dd></dl>
+      </li>
+      <li class="proposal-card">
+        <div class="proposal-heading"><span class="proposal-number" aria-hidden="true">02</span><h2>Add Another FLEX Spot</h2></div>
+        <p>Add a second standard FLEX position that can be filled by a running back, wide receiver or tight end.</p>
+        <dl><dt>What changes</dt><dd>Teams would start one more skill-position player each week, increasing the value of roster depth and giving managers more lineup flexibility.</dd></dl>
+      </li>
+      <li class="proposal-card">
+        <div class="proposal-heading"><span class="proposal-number" aria-hidden="true">03</span><h2>Remove Kicker</h2></div>
+        <p>Remove the kicker position from the starting lineup for the 2027 season.</p>
+        <dl><dt>What changes</dt><dd>Managers would no longer need to roster or start a kicker each week.</dd></dl>
+      </li>
+      <li class="proposal-card">
+        <div class="proposal-heading"><span class="proposal-number" aria-hidden="true">04</span><h2>Remove Defense</h2></div>
+        <p>Remove the team defense (D/ST) position from the starting lineup.</p>
+        <dl><dt>What changes</dt><dd>Team defense would no longer contribute to weekly fantasy scores.</dd></dl>
+      </li>
+      <li class="proposal-card">
+        <div class="proposal-heading"><span class="proposal-number" aria-hidden="true">05</span><h2>Add Median Scoring</h2></div>
+        <p>Add a second regular-season result each week based on how a team's score compares with the league median.</p>
+        <dl><dt>What changes</dt><dd>A team earns one result against its scheduled opponent and another against the median, giving the six highest-scoring teams an additional win in a typical week.</dd></dl>
+        <a class="proposal-link" href="median-standings.html">See how median scoring would have affected the 2026 standings →</a>
+      </li>
+      <li class="proposal-card">
+        <div class="proposal-heading"><span class="proposal-number" aria-hidden="true">06</span><h2>Change League Payouts</h2></div>
+        <p>Remove the cash prize for the team that finishes with the highest weekly score the most times during the season.</p>
+        <dl><dt>What changes</dt><dd>The league would decide how to redistribute the prize money among the remaining payouts.</dd></dl>
+      </li>
+    </ol>
+  </main>
+  <footer><div class="container">CHQ Fantasy Keeper League • 2027 Rule Proposals • Built for bragging rights.</div></footer>
+</body>
+</html>
