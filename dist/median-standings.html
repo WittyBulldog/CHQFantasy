@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHQ Fantasy Keeper League — Power Rankings</title>
+<style>
+:root {
+  --bg:#080b12; --panel:#101621; --line:#273143; --text:#f5f7fb;
+  --muted:#9ca8bb; --gold:#f5c451; --gold2:#ffe39a;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:radial-gradient(circle at 50% 0,rgba(245,196,81,.08),transparent 35rem),var(--bg);
+}
+a { color:inherit; text-decoration:none; }
+.container { width:min(1180px,calc(100% - 32px)); margin:auto; }
+header { border-bottom:1px solid var(--line); background:linear-gradient(135deg,#0b0f18,#151b28); }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+.brand { font-size:14px; font-weight:900; letter-spacing:.08em; }
+.brand span { color:var(--gold); }
+.navlinks { display:flex; gap:18px; font-size:13px; color:var(--muted); }
+.navlinks a:hover { color:white; }
+.active-nav { color:var(--gold2); border-bottom:2px solid var(--gold); padding-bottom:4px; }
+.hero { padding:48px 0 52px; text-align:center; }
+.kicker, .eyebrow { color:var(--gold); font-size:11px; font-weight:900; letter-spacing:.14em; text-transform:uppercase; }
+.kicker {
+  display:inline-flex;
+  align-items:center;
+  max-width:100%;
+  padding:7px 12px;
+  border:1px solid rgba(245,196,81,.28);
+  border-radius:999px;
+  background:rgba(245,196,81,.06);
+  color:var(--gold2);
+  font-weight:800;
+}
+.hero h1 { margin:16px 0; font-size:clamp(34px,7vw,68px); line-height:1.05; letter-spacing:-.04em; }
+.hero p { max-width:600px; margin:auto; color:var(--muted); line-height:1.7; }
+.weekly-content { padding:40px 0 64px; }
+.weekly-heading { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-bottom:24px; }
+.weekly-heading h2 { margin:8px 0 0; font-size:28px; letter-spacing:-.03em; }
+.status { margin:0; padding:9px 12px; border:1px solid var(--line); border-radius:999px; font-size:12px; color:var(--muted); }
+.weekly-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.weekly-card { min-width:0; padding:26px; border:1px solid var(--line); border-radius:18px; background:linear-gradient(145deg,#151e2c,#0d141e); overflow-wrap:anywhere; }
+.category { display:flex; align-items:center; gap:10px; margin-bottom:20px; }
+.category-icon { display:grid; place-items:center; flex:0 0 44px; height:44px; font-size:24px; border-radius:12px; background:rgba(245,196,81,.08); }
+.weekly-card h3 { margin:0; font-size:22px; line-height:1.3; letter-spacing:-.025em; }
+.weekly-card p { color:var(--muted); font-size:14px; line-height:1.75; }
+.weekly-card .result-title { color:var(--gold2); font-size:17px; font-weight:800; margin:20px 0 8px; }
+.weekly-card dl { margin:24px 0 0; }
+.weekly-stat { padding:14px 0; border-top:1px solid var(--line); }
+.weekly-stat dt { color:var(--muted); font-size:12px; line-height:1.5; }
+.weekly-stat dd { margin:5px 0 0; font-size:15px; font-weight:800; line-height:1.5; }
+.weekly-card .result-note { margin:20px 0 0; }
+.season-awards { margin-top:44px; padding-top:32px; border-top:1px solid var(--line); }
+.season-awards h2 { font-size:28px; margin:8px 0 12px; }
+.award-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; align-items:start; }
+.award-standings { list-style:none; padding:0; margin:16px 0 0; }
+.award-standings li + li { border-top:1px solid var(--line); margin-top:16px; padding-top:16px; }
+.award-standings h4 { margin:0; font-size:17px; color:var(--gold2); }
+.award-standings p { margin:6px 0 0; }
+.award-standings li { min-width:0; padding:16px 12px; border-radius:10px; }
+.award-standings .award-leader { background:rgba(245,196,81,.07); }
+.weekly-card .award-row-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:12px 0; }
+.award-row-stats dt { font-size:11px; line-height:1.5; color:var(--muted); }
+.award-row-stats dd { margin:4px 0 0; font-size:18px; font-weight:800; font-variant-numeric:tabular-nums; }
+@media(max-width:700px) { .award-grid { grid-template-columns:minmax(0,1fr); } }
+.recap-note { margin:0 0 24px; color:var(--muted); font-size:14px; line-height:1.7; }
+.weekly-card .source-link { display:inline-block; margin-top:16px; padding:10px 0; color:var(--gold2); text-decoration:underline; text-underline-offset:3px; font-size:13px; }
+footer { border-top:1px solid var(--line); padding:26px 0 36px; text-align:center; color:var(--muted); font-size:12px; line-height:1.7; }
+@media(max-width:900px) { .weekly-grid { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:600px) {
+  .hero { padding:32px 0 36px; }
+  .hero p { font-size:14px; }
+  .weekly-content { padding:28px 0 44px; }
+  .weekly-card { padding:20px 16px; }
+  .weekly-card h3 { font-size:21px; }
+}
+</style>
+<link rel="stylesheet" href="mobile-nav.css">
+
+</head><body><header><div class="container"><nav class="nav" aria-label="Main navigation">
+  <div class="brand">CHQ <span>FANTASY</span> KEEPER LEAGUE</div>
+  <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Open navigation menu" hidden>
+    <span class="nav-toggle-icon" aria-hidden="true"><span></span></span><span>Menu</span>
+  </button>
+  <div class="navlinks" id="site-navigation">
+    <a href="index.html">Home</a>
+    <details class="nav-group"><summary>This Week<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="weekly-updates.html">Weekly Updates</a>
+<a href="matchup.html">Matchup of the Week</a>
+<a href="power-rankings.html">Power Rankings</a></div></details>
+<details class="nav-group active-group"><summary>League<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="median-standings.html" class="active-nav" aria-current="page">Median Standings</a>
+<a href="players.html">Players</a>
+<a href="rules.html">Rules</a>
+<a href="payouts.html">Payouts</a></div></details>
+<details class="nav-group"><summary>Records &amp; History<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="records.html">Records</a>
+<a href="career.html">Career Records</a>
+<a href="history.html">History</a></div></details>
+<details class="nav-group"><summary>League Fun<span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-submenu"><a href="quotes.html">Quotes</a>
+<a href="punishment-poll.html">Punishment Poll</a></div></details>
+  </div>
+</nav>
+<style>
+.hero{padding:32px 0}.hero h1{font-size:clamp(30px,5vw,58px)}
+.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:28px 0 16px}
+h2{margin:0;font-size:22px}select{background:#151d2b;color:var(--gold2);padding:11px 16px;border:1px solid #495267;border-radius:8px;font:inherit;font-weight:700}
+.wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:center;font-size:14px}
+th,td{padding:12px 10px;border-bottom:1px solid var(--line)}th{background:#192231;color:#bcc8da;text-transform:uppercase;font-size:11px;letter-spacing:.07em}
+td:first-child,small{color:var(--muted)}:is(td,th):nth-child(2){text-align:left;font-weight:700}
+tbody tr:hover{background:#1b2433}.gold{color:var(--gold);font-weight:800;font-size:16px}
+i{display:inline-grid;place-items:center;width:21px;height:23px;margin:0 1px;border-radius:4px;font:700 11px system-ui}
+.W{background:#123733;color:#77e1bf}.L{background:#39242e;color:#ffa3ae}
+.note{color:#adbbcf;font-size:14px;line-height:1.6;margin:16px 0 40px}
+@media(max-width:700px){td,th{padding:12px 5px;font-size:12px}.gold{font-size:13px}td:nth-child(2){white-space:normal}.extra{display:none}}
+</style><div class="hero"><div class="kicker">2026 REGULAR SEASON &nbsp; / &nbsp; WEEKS 1–14</div><h1>MEDIAN STANDINGS</h1><p>What if every team played twice each week? One result comes from your matchup. The other comes from beating the league median.</p></div></div></header>
+<main class="container"><div class="bar"><h2 id="title">Combined standings</h2><select aria-label="View results" id="view"><option value="0">Full season</option><option value="14">Week 14</option><option value="13">Week 13</option><option value="12">Week 12</option><option value="11">Week 11</option><option value="10">Week 10</option><option value="9">Week 9</option><option value="8">Week 8</option><option value="7">Week 7</option><option value="6">Week 6</option><option value="5">Week 5</option><option value="4">Week 4</option><option value="3">Week 3</option><option value="2">Week 2</option><option value="1">Week 1</option></select></div>
+<div class="wrap"><table id="season"><thead><tr><th>#</th><th>Team</th><th>Combined</th><th>H2H</th><th>Median</th><th class="extra">Points</th><th class="extra">vs. median &nbsp; · &nbsp; Wk 1 → 14</th></tr></thead><tbody><tr><td>1</td><td>Silence of the Lamb</td><td class="gold">22–6</td><td>10–4</td><td>12–2</td><td class="extra">1885.70</td><td class="extra"><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i></td></tr><tr><td>2</td><td>DonkeyWoodDean</td><td class="gold">20–8</td><td>10–4</td><td>10–4</td><td class="extra">2004.00</td><td class="extra"><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="W">W</i></td></tr><tr><td>3</td><td>Chris’s Team</td><td class="gold">20–8</td><td>10–4</td><td>10–4</td><td class="extra">1856.52</td><td class="extra"><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i></td></tr><tr><td>4</td><td>Mels-16</td><td class="gold">19–9</td><td>11–3</td><td>8–6</td><td class="extra">1837.84</td><td class="extra"><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="W">W</i></td></tr><tr><td>5</td><td>Mark’s Team</td><td class="gold">16–12</td><td>9–5</td><td>7–7</td><td class="extra">1700.66</td><td class="extra"><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i></td></tr><tr><td>6</td><td>Slim Pickens</td><td class="gold">14–14</td><td>5–9</td><td>9–5</td><td class="extra">1752.10</td><td class="extra"><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i></td></tr><tr><td>7</td><td>Overdue Bills</td><td class="gold">13–15</td><td>7–7</td><td>6–8</td><td class="extra">1648.56</td><td class="extra"><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i></td></tr><tr><td>8</td><td>Daniel’s Primo Team</td><td class="gold">11–17</td><td>6–8</td><td>5–9</td><td class="extra">1646.92</td><td class="extra"><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i></td></tr><tr><td>9</td><td>Beast Infection</td><td class="gold">10–18</td><td>5–9</td><td>5–9</td><td class="extra">1411.92</td><td class="extra"><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i></td></tr><tr><td>10</td><td>Dillon’s Team</td><td class="gold">9–19</td><td>4–10</td><td>5–9</td><td class="extra">1583.74</td><td class="extra"><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i></td></tr><tr><td>11</td><td>West Coast</td><td class="gold">8–20</td><td>4–10</td><td>4–10</td><td class="extra">1541.92</td><td class="extra"><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="L">L</i></td></tr><tr><td>12</td><td>Gotham Knights</td><td class="gold">6–22</td><td>3–11</td><td>3–11</td><td class="extra">1479.10</td><td class="extra"><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i><i class="W">W</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="L">L</i><i class="W">W</i></td></tr></tbody></table><table hidden id="weekly"></table></div>
+<p class="note">The median is the average of the sixth and seventh highest scores each week. Total points break ties in the combined standings. Select a week to see each team’s score and both results.</p></main>
+<script>
+const weeks=[{"med":12666,"rows":[{"team":"DonkeyWoodDean","p":16304,"opp":16156,"med":12666},{"team":"Chris’s Team","p":16156,"opp":16304,"med":12666},{"team":"Overdue Bills","p":15716,"opp":14146,"med":12666},{"team":"Beast Infection","p":15340,"opp":9562,"med":12666},{"team":"Silence of the Lamb","p":14146,"opp":15716,"med":12666},{"team":"Mels-16","p":13186,"opp":9952,"med":12666},{"team":"Gotham Knights","p":12146,"opp":9486,"med":12666},{"team":"Mark’s Team","p":12142,"opp":8740,"med":12666},{"team":"Daniel’s Primo Team","p":9952,"opp":13186,"med":12666},{"team":"West Coast","p":9562,"opp":15340,"med":12666},{"team":"Dillon’s Team","p":9486,"opp":12146,"med":12666},{"team":"Slim Pickens","p":8740,"opp":12142,"med":12666}]},{"med":11222,"rows":[{"team":"Slim Pickens","p":15636,"opp":9728,"med":11222},{"team":"DonkeyWoodDean","p":15298,"opp":11220,"med":11222},{"team":"Mels-16","p":14558,"opp":12582,"med":11222},{"team":"Overdue Bills","p":12582,"opp":14558,"med":11222},{"team":"Mark’s Team","p":12226,"opp":9572,"med":11222},{"team":"Dillon’s Team","p":11224,"opp":10758,"med":11222},{"team":"Gotham Knights","p":11220,"opp":15298,"med":11222},{"team":"Chris’s Team","p":11202,"opp":7210,"med":11222},{"team":"Silence of the Lamb","p":10758,"opp":11224,"med":11222},{"team":"West Coast","p":9728,"opp":15636,"med":11222},{"team":"Daniel’s Primo Team","p":9572,"opp":12226,"med":11222},{"team":"Beast Infection","p":7210,"opp":11202,"med":11222}]},{"med":11894,"rows":[{"team":"DonkeyWoodDean","p":18026,"opp":10350,"med":11894},{"team":"Mels-16","p":15148,"opp":13010,"med":11894},{"team":"Chris’s Team","p":14132,"opp":11944,"med":11894},{"team":"Dillon’s Team","p":13010,"opp":15148,"med":11894},{"team":"Silence of the Lamb","p":12314,"opp":11210,"med":11894},{"team":"Slim Pickens","p":11944,"opp":14132,"med":11894},{"team":"Mark’s Team","p":11844,"opp":6826,"med":11894},{"team":"Gotham Knights","p":11210,"opp":12314,"med":11894},{"team":"Daniel’s Primo Team","p":10436,"opp":8988,"med":11894},{"team":"Beast Infection","p":10350,"opp":18026,"med":11894},{"team":"West Coast","p":8988,"opp":10436,"med":11894},{"team":"Overdue Bills","p":6826,"opp":11844,"med":11894}]},{"med":12634,"rows":[{"team":"Mels-16","p":19662,"opp":16542,"med":12634},{"team":"Silence of the Lamb","p":16542,"opp":19662,"med":12634},{"team":"DonkeyWoodDean","p":16428,"opp":9928,"med":12634},{"team":"Beast Infection","p":14304,"opp":8898,"med":12634},{"team":"Dillon’s Team","p":13848,"opp":10540,"med":12634},{"team":"Daniel’s Primo Team","p":13326,"opp":6158,"med":12634},{"team":"Overdue Bills","p":11942,"opp":7928,"med":12634},{"team":"Mark’s Team","p":10540,"opp":13848,"med":12634},{"team":"Slim Pickens","p":9928,"opp":16428,"med":12634},{"team":"Gotham Knights","p":8898,"opp":14304,"med":12634},{"team":"West Coast","p":7928,"opp":11942,"med":12634},{"team":"Chris’s Team","p":6158,"opp":13326,"med":12634}]},{"med":12543,"rows":[{"team":"DonkeyWoodDean","p":20674,"opp":13616,"med":12543},{"team":"West Coast","p":17668,"opp":12406,"med":12543},{"team":"Slim Pickens","p":14484,"opp":8844,"med":12543},{"team":"Daniel’s Primo Team","p":13616,"opp":20674,"med":12543},{"team":"Silence of the Lamb","p":12880,"opp":11830,"med":12543},{"team":"Mels-16","p":12680,"opp":11046,"med":12543},{"team":"Dillon’s Team","p":12406,"opp":17668,"med":12543},{"team":"Mark’s Team","p":11830,"opp":12880,"med":12543},{"team":"Chris’s Team","p":11508,"opp":10640,"med":12543},{"team":"Gotham Knights","p":11046,"opp":12680,"med":12543},{"team":"Overdue Bills","p":10640,"opp":11508,"med":12543},{"team":"Beast Infection","p":8844,"opp":14484,"med":12543}]},{"med":10474,"rows":[{"team":"Overdue Bills","p":12550,"opp":7608,"med":10474},{"team":"Silence of the Lamb","p":11862,"opp":9674,"med":10474},{"team":"Beast Infection","p":11786,"opp":10680,"med":10474},{"team":"Slim Pickens","p":11752,"opp":10268,"med":10474},{"team":"Chris’s Team","p":11020,"opp":10170,"med":10474},{"team":"Daniel’s Primo Team","p":10680,"opp":11786,"med":10474},{"team":"Gotham Knights","p":10268,"opp":11752,"med":10474},{"team":"Dillon’s Team","p":10170,"opp":11020,"med":10474},{"team":"Mark’s Team","p":9908,"opp":7706,"med":10474},{"team":"West Coast","p":9674,"opp":11862,"med":10474},{"team":"Mels-16","p":7706,"opp":9908,"med":10474},{"team":"DonkeyWoodDean","p":7608,"opp":12550,"med":10474}]},{"med":12734,"rows":[{"team":"Daniel’s Primo Team","p":16934,"opp":15348,"med":12734},{"team":"Slim Pickens","p":15348,"opp":16934,"med":12734},{"team":"DonkeyWoodDean","p":14142,"opp":12478,"med":12734},{"team":"Silence of the Lamb","p":14022,"opp":11662,"med":12734},{"team":"West Coast","p":13426,"opp":9862,"med":12734},{"team":"Gotham Knights","p":12990,"opp":8798,"med":12734},{"team":"Dillon’s Team","p":12478,"opp":14142,"med":12734},{"team":"Chris’s Team","p":11662,"opp":14022,"med":12734},{"team":"Mels-16","p":9862,"opp":13426,"med":12734},{"team":"Mark’s Team","p":8798,"opp":12990,"med":12734},{"team":"Beast Infection","p":8122,"opp":8032,"med":12734},{"team":"Overdue Bills","p":8032,"opp":8122,"med":12734}]},{"med":12628,"rows":[{"team":"Chris’s Team","p":17098,"opp":12158,"med":12628},{"team":"Daniel’s Primo Team","p":16046,"opp":12860,"med":12628},{"team":"Slim Pickens","p":14430,"opp":11636,"med":12628},{"team":"Dillon’s Team","p":13628,"opp":8740,"med":12628},{"team":"Gotham Knights","p":12860,"opp":16046,"med":12628},{"team":"Mark’s Team","p":12844,"opp":12412,"med":12628},{"team":"West Coast","p":12412,"opp":12844,"med":12628},{"team":"Mels-16","p":12158,"opp":17098,"med":12628},{"team":"Overdue Bills","p":11636,"opp":14430,"med":12628},{"team":"Silence of the Lamb","p":10458,"opp":9304,"med":12628},{"team":"DonkeyWoodDean","p":9304,"opp":10458,"med":12628},{"team":"Beast Infection","p":8740,"opp":13628,"med":12628}]},{"med":11970,"rows":[{"team":"West Coast","p":14718,"opp":7902,"med":11970},{"team":"Chris’s Team","p":14586,"opp":12108,"med":11970},{"team":"Silence of the Lamb","p":14014,"opp":13210,"med":11970},{"team":"Beast Infection","p":13210,"opp":14014,"med":11970},{"team":"Slim Pickens","p":12410,"opp":9656,"med":11970},{"team":"Mark’s Team","p":12108,"opp":14586,"med":11970},{"team":"Mels-16","p":11832,"opp":8600,"med":11970},{"team":"Daniel’s Primo Team","p":11166,"opp":8196,"med":11970},{"team":"Dillon’s Team","p":9656,"opp":12410,"med":11970},{"team":"DonkeyWoodDean","p":8600,"opp":11832,"med":11970},{"team":"Overdue Bills","p":8196,"opp":11166,"med":11970},{"team":"Gotham Knights","p":7902,"opp":14718,"med":11970}]},{"med":12789,"rows":[{"team":"Mark’s Team","p":17442,"opp":15192,"med":12789},{"team":"Chris’s Team","p":15762,"opp":12020,"med":12789},{"team":"Dillon’s Team","p":15576,"opp":8522,"med":12789},{"team":"Silence of the Lamb","p":15358,"opp":13558,"med":12789},{"team":"DonkeyWoodDean","p":15192,"opp":17442,"med":12789},{"team":"Slim Pickens","p":13558,"opp":15358,"med":12789},{"team":"West Coast","p":12020,"opp":15762,"med":12789},{"team":"Mels-16","p":11896,"opp":7268,"med":12789},{"team":"Overdue Bills","p":11564,"opp":8420,"med":12789},{"team":"Daniel’s Primo Team","p":8522,"opp":15576,"med":12789},{"team":"Gotham Knights","p":8420,"opp":11564,"med":12789},{"team":"Beast Infection","p":7268,"opp":11896,"med":12789}]},{"med":11359,"rows":[{"team":"Mels-16","p":15080,"opp":13650,"med":11359},{"team":"Slim Pickens","p":13650,"opp":15080,"med":11359},{"team":"Silence of the Lamb","p":13220,"opp":9720,"med":11359},{"team":"Chris’s Team","p":13134,"opp":11076,"med":11359},{"team":"DonkeyWoodDean","p":12016,"opp":11082,"med":11359},{"team":"Mark’s Team","p":11636,"opp":6016,"med":11359},{"team":"West Coast","p":11082,"opp":12016,"med":11359},{"team":"Gotham Knights","p":11076,"opp":13134,"med":11359},{"team":"Overdue Bills","p":10766,"opp":10386,"med":11359},{"team":"Dillon’s Team","p":10386,"opp":10766,"med":11359},{"team":"Daniel’s Primo Team","p":9720,"opp":13220,"med":11359},{"team":"Beast Infection","p":6016,"opp":11636,"med":11359}]},{"med":13440,"rows":[{"team":"DonkeyWoodDean","p":21262,"opp":13870,"med":13440},{"team":"Overdue Bills","p":15954,"opp":15794,"med":13440},{"team":"Silence of the Lamb","p":15794,"opp":15954,"med":13440},{"team":"Beast Infection","p":14014,"opp":7182,"med":13440},{"team":"Chris’s Team","p":13870,"opp":21262,"med":13440},{"team":"Mark’s Team","p":13806,"opp":13074,"med":13440},{"team":"Slim Pickens","p":13074,"opp":13806,"med":13440},{"team":"Mels-16","p":12874,"opp":12276,"med":13440},{"team":"Daniel’s Primo Team","p":12276,"opp":12874,"med":13440},{"team":"Gotham Knights","p":8936,"opp":8110,"med":13440},{"team":"Dillon’s Team","p":8110,"opp":8936,"med":13440},{"team":"West Coast","p":7182,"opp":14014,"med":13440}]},{"med":11244,"rows":[{"team":"Mark’s Team","p":16030,"opp":11160,"med":11244},{"team":"Chris’s Team","p":15736,"opp":7402,"med":11244},{"team":"Mels-16","p":14514,"opp":11928,"med":11244},{"team":"Overdue Bills","p":11928,"opp":14514,"med":11244},{"team":"West Coast","p":11366,"opp":8736,"med":11244},{"team":"Silence of the Lamb","p":11328,"opp":8480,"med":11244},{"team":"Daniel’s Primo Team","p":11160,"opp":16030,"med":11244},{"team":"DonkeyWoodDean","p":10932,"opp":8500,"med":11244},{"team":"Slim Pickens","p":8736,"opp":11366,"med":11244},{"team":"Gotham Knights","p":8500,"opp":10932,"med":11244},{"team":"Dillon’s Team","p":8480,"opp":11328,"med":11244},{"team":"Beast Infection","p":7402,"opp":15736,"med":11244}]},{"med":11979,"rows":[{"team":"Overdue Bills","p":16524,"opp":8912,"med":11979},{"team":"Silence of the Lamb","p":15874,"opp":12438,"med":11979},{"team":"DonkeyWoodDean","p":14614,"opp":8586,"med":11979},{"team":"Chris’s Team","p":13628,"opp":11520,"med":11979},{"team":"Mels-16","p":12628,"opp":9916,"med":11979},{"team":"Gotham Knights","p":12438,"opp":15874,"med":11979},{"team":"Slim Pickens","p":11520,"opp":13628,"med":11979},{"team":"Daniel’s Primo Team","p":11286,"opp":8438,"med":11979},{"team":"Dillon’s Team","p":9916,"opp":12628,"med":11979},{"team":"Mark’s Team","p":8912,"opp":16524,"med":11979},{"team":"Beast Infection","p":8586,"opp":14614,"med":11979},{"team":"West Coast","p":8438,"opp":11286,"med":11979}]}],fmt=p=>(p/100).toFixed(2)
+document.querySelector('#view').onchange=function(){
+const w=weeks[this.value-1],table=document.querySelector('#weekly')
+document.querySelector('#season').hidden=!!w
+table.hidden=!w
+document.querySelector('#title').textContent=w?'Week '+this.value+' · Median '+fmt(w.med):'Combined standings'
+if(w)table.innerHTML='<thead><tr><th>#</th><th>Team</th><th>Score</th><th>H2H</th><th>Median</th><th>Record</th></tr></thead><tbody>'+w.rows.map(({team,p,opp,med},i)=>{let a=+(p>opp),b=+(p>med);return '<tr><td>'+(i+1)+'</td><td>'+team+'</td><td>'+fmt(p)+'</td><td>'+(a?'W':'L')+' <small class="extra">vs '+fmt(opp)+'</small></td><td>'+(b?'W':'L')+' <small class="extra">'+(b?'+':'')+fmt(p-med)+'</small></td><td class="gold">'+(a+b)+'–'+(2-a-b)+'</td></tr>'}).join('')+'</tbody>'
+}
+</script><script src="mobile-nav.js" defer></script></body></html>
